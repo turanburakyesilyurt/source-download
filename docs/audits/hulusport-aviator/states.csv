@@ -21,4 +21,18 @@ G14,iPhone SE tutorial,Open How To Play from the in-game menu in iPhone SE emula
 G15,desktop all bets tab repeat,Return to All Bets from Top during the desktop repeat pass.
 G16,public game JS and CSS static references,Read the public game stylesheet and script and extract literal media URL references.
 G17,iPhone SE chat panel toggled,Use the in-game chat icon in iPhone SE emulation without posting.
-G18,iPhone SE chat panel restored,Use the chat icon again to restore the panel to its prior state.
+G18,Mobile chat repeat activation,Activate chat again. Restoration remains unverified.
+G19,Tablet board,Select iPad Mini and compare the Top control with the canvas.
+G20,Free Bets,Open the menu and view Free Bets. Close with ×.
+G21,My Bet History,Open the menu and view My Bet History. Close with ×.
+G22,Desktop reload,Reload the route and check the game board and rotating avatar requests.
+G23,Post-dialog resource sample,"After the desktop reload, cycle the six menu dialogs, close each and read Resource Timing."
+L01,Top / Win / Month,"Open Top and select Win, then Month."
+L02,Top / Win / Year,"Open Top and select Win, then Year."
+L03,Top / Win / Day,"Open Top and select Win, then Day."
+L04,Top / Rounds / Month,"Open Top and select Rounds, then Month."
+L05,Top / Rounds / Year,"Open Top and select Rounds, then Year."
+L06,Top / Rounds / Day,"Open Top and select Rounds, then Day."
+L07,Top / X / Month,"Open Top and select X, then Month."
+L08,Top / X / Year,"Open Top and select X, then Year."
+L09,Top / X / Day,"Open Top and select X, then Day."

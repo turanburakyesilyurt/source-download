@@ -1,0 +1,24 @@
+state,screen_or_state,trigger
+F01,Inter stylesheet and font subsets,Resolve the Inter stylesheet requested by the game and enumerate the distinct WOFF2 files it declares.
+G01,desktop live launch and passive rounds,Open Aviator in the signed-in Hulusport session and observe passive rounds without placing a bet.
+G02,desktop provably fair information,Open Provably Fair Game from the bets panel.
+G03,desktop previous round tab,Select Previous on the bets panel.
+G04,desktop top tab,Select Top on the bets panel.
+G05,desktop settings menu,Open the in-game menu from the header.
+G06,desktop How To Play,"From the in-game menu, select How To Play."
+G07,desktop game rules,"From the in-game menu, select Game Rules."
+G08,desktop game limits,"From the in-game menu, select Game Limits."
+G09,desktop fairness settings,"From the in-game menu, open Provably Fair Settings and view it without editing the seed."
+G10-animation,Animation toggled,Toggle Animation off or on in the in-game menu.
+G10-music,Music toggled,Toggle Music off or on in the in-game menu.
+G10-sound,Sound toggled,Toggle Sound off or on in the in-game menu.
+G11-animation,Animation restored,Toggle Animation back to its original setting.
+G11-music,Music restored,Toggle Music back to its original setting.
+G11-sound,Sound restored,Toggle Sound back to its original setting.
+G12,desktop expanded multiplier history,Open the multiplier-history expansion from the flight panel.
+G13,iPhone SE live launch and passive rounds,Set Chrome to iPhone SE emulation and observe live rounds without a bet.
+G14,iPhone SE tutorial,Open How To Play from the in-game menu in iPhone SE emulation.
+G15,desktop all bets tab repeat,Return to All Bets from Top during the desktop repeat pass.
+G16,public game JS and CSS static references,Read the public game stylesheet and script and extract literal media URL references.
+G17,iPhone SE chat panel toggled,Use the in-game chat icon in iPhone SE emulation without posting.
+G18,iPhone SE chat panel restored,Use the chat icon again to restore the panel to its prior state.
